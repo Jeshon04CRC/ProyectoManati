@@ -1,0 +1,28 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.16f1 (a56f230f6470) revision 10841891'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-jesho" at "2026-10-28T13:08:22.839854Z"
+OS: 'Windows 11  (10.0.26200) Core' Language: 'es' Physical Memory: 16215 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-10-28T13:08:22Z
+
+COMMAND LINE ARGUMENTS:
+G:\Realidad Virtual\Unity\Editor\6000.3.16f1\Editor\Unity.exe
+-batchmode
+-nographics
+-projectPath
+G:/Realidad Virtual/Unity/ProyectoManati
+-executeMethod
+MLocomotionVerification.Run
+-logFile
+G:/Realidad Virtual/Unity/ProyectoManati/Assets/Manatee/Documentation/ProgressiveUnityVerification.log
+Successfully changed project path to: G:/Realidad Virtual/Unity/ProyectoManati
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-jesho"
+[Licensing::IpcConnector] LicenseClient-jesho channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-jesho-6000.3.16" at "2026-10-28T13:08:26.1879497Z"
+G:/Realidad Virtual/Unity/ProyectoManati
+Exiting without the bug reporter. Application will terminate with return code 1

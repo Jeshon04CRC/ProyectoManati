@@ -1,0 +1,158 @@
+{
+    "rule_activity_interval": {
+        "lesson_num": 0
+    },
+    "rule_lettuce_probability": {
+        "lesson_num": 0
+    },
+    "lettuce_pickup_radius": {
+        "lesson_num": 0
+    },
+    "rule_grass_probability": {
+        "lesson_num": 0
+    },
+    "rule_breath_probability": {
+        "lesson_num": 0
+    },
+    "rule_rest_probability": {
+        "lesson_num": 0
+    },
+    "breath_lesson": {
+        "lesson_num": 0
+    },
+    "breath_episode_probability": {
+        "lesson_num": 0
+    },
+    "breath_delay_min_seconds": {
+        "lesson_num": 0
+    },
+    "breath_delay_max_seconds": {
+        "lesson_num": 0
+    },
+    "breath_column_radius": {
+        "lesson_num": 0
+    },
+    "breath_progress_budget": {
+        "lesson_num": 0
+    },
+    "breath_ascent_reward_per_metre": {
+        "lesson_num": 0
+    },
+    "breath_ascent_reward_cap": {
+        "lesson_num": 0
+    },
+    "breath_lateral_cost_per_metre": {
+        "lesson_num": 0
+    },
+    "breath_complete_reward": {
+        "lesson_num": 0
+    },
+    "breath_timeout_seconds": {
+        "lesson_num": 0
+    },
+    "rest_episode_probability": {
+        "lesson_num": 0
+    },
+    "interest_episode_probability": {
+        "lesson_num": 0
+    },
+    "navigation_progress_budget": {
+        "lesson_num": 0
+    },
+    "food_alignment_budget": {
+        "lesson_num": 0
+    },
+    "food_capture_reward": {
+        "lesson_num": 0
+    },
+    "task_time_cost_per_second": {
+        "lesson_num": 0
+    },
+    "task_moving_time_multiplier": {
+        "lesson_num": 0
+    },
+    "task_failure_cost": {
+        "lesson_num": 0
+    },
+    "task_action_change_cost": {
+        "lesson_num": 0
+    },
+    "task_excess_travel_cost_per_metre": {
+        "lesson_num": 0
+    },
+    "turn_excess_cost_per_radian": {
+        "lesson_num": 0
+    },
+    "steering_reversal_cost": {
+        "lesson_num": 0
+    },
+    "tail_high_effort_cost_per_second": {
+        "lesson_num": 0
+    },
+    "attention_reward_fraction": {
+        "lesson_num": 0
+    },
+    "ManateeLocomotionAudioVisual": {
+        "checkpoints": [
+            {
+                "steps": 969754,
+                "file_path": "results\\ManatiActividadesObstacle01\\ManateeLocomotionAudioVisual\\ManateeLocomotionAudioVisual-969754.onnx",
+                "reward": -0.683149720231692,
+                "creation_time": 1795633330.2991846,
+                "auxillary_file_paths": [
+                    "results\\ManatiActividadesObstacle01\\ManateeLocomotionAudioVisual\\ManateeLocomotionAudioVisual-969754.pt"
+                ]
+            },
+            {
+                "steps": 979770,
+                "file_path": "results\\ManatiActividadesObstacle01\\ManateeLocomotionAudioVisual\\ManateeLocomotionAudioVisual-979770.onnx",
+                "reward": -1.147193550132215,
+                "creation_time": 1795633428.7885494,
+                "auxillary_file_paths": [
+                    "results\\ManatiActividadesObstacle01\\ManateeLocomotionAudioVisual\\ManateeLocomotionAudioVisual-979770.pt"
+                ]
+            },
+            {
+                "steps": 989962,
+                "file_path": "results\\ManatiActividadesObstacle01\\ManateeLocomotionAudioVisual\\ManateeLocomotionAudioVisual-989962.onnx",
+                "reward": -2.3154128789901733,
+                "creation_time": 1795633529.3367107,
+                "auxillary_file_paths": [
+                    "results\\ManatiActividadesObstacle01\\ManateeLocomotionAudioVisual\\ManateeLocomotionAudioVisual-989962.pt"
+                ]
+            },
+            {
+                "steps": 999992,
+                "file_path": "results\\ManatiActividadesObstacle01\\ManateeLocomotionAudioVisual\\ManateeLocomotionAudioVisual-999992.onnx",
+                "reward": -1.0273604333400725,
+                "creation_time": 1795633627.1511102,
+                "auxillary_file_paths": [
+                    "results\\ManatiActividadesObstacle01\\ManateeLocomotionAudioVisual\\ManateeLocomotionAudioVisual-999992.pt"
+                ]
+            },
+            {
+                "steps": 1000248,
+                "file_path": "results\\ManatiActividadesObstacle01\\ManateeLocomotionAudioVisual\\ManateeLocomotionAudioVisual-1000248.onnx",
+                "reward": -1.0273604333400725,
+                "creation_time": 1795633627.2158191,
+                "auxillary_file_paths": [
+                    "results\\ManatiActividadesObstacle01\\ManateeLocomotionAudioVisual\\ManateeLocomotionAudioVisual-1000248.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1000248,
+            "file_path": "results\\ManatiActividadesObstacle01\\ManateeLocomotionAudioVisual.onnx",
+            "reward": -1.0273604333400725,
+            "creation_time": 1795633627.2158191,
+            "auxillary_file_paths": [
+                "results\\ManatiActividadesObstacle01\\ManateeLocomotionAudioVisual\\ManateeLocomotionAudioVisual-1000248.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.14.1+cpu"
+    }
+}

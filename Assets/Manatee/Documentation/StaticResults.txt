@@ -1,0 +1,3 @@
+PASS: approach shaping rewards ascent/descent and turning, penalizes wrong vertical motion, and gives no idle progress.
+PASS: 20,001 production gait samples bounded; four piecewise boundaries continuous; alternating support and non-overlapping recovery; 25/5 scene and observation structure preserved.
+LIMIT: Pure math shim and source checks; no Unity physics, rig rendering, ONNX inference or Quest profiling.

@@ -1,0 +1,860 @@
+{
+    "name": "root",
+    "gauges": {
+        "ManateeLocomotionPursuit.Policy.Entropy.mean": {
+            "value": 1.2898149490356445,
+            "min": 1.2898149490356445,
+            "max": 1.3094910383224487,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Policy.Entropy.sum": {
+            "value": 6397.482421875,
+            "min": 5918.8994140625,
+            "max": 6839.4794921875,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Step.mean": {
+            "value": 1999894.0,
+            "min": 1309998.0,
+            "max": 1999894.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Step.sum": {
+            "value": 1999894.0,
+            "min": 1309998.0,
+            "max": 1999894.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Policy.ExtrinsicValueEstimate.mean": {
+            "value": 1.1701395511627197,
+            "min": 1.0951642990112305,
+            "max": 1.2671265602111816,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Policy.ExtrinsicValueEstimate.sum": {
+            "value": 38.61460494995117,
+            "min": 31.14455795288086,
+            "max": 39.46178436279297,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Environment.EpisodeLength.mean": {
+            "value": 205.66666666666666,
+            "min": 196.30769230769232,
+            "max": 286.625,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Environment.EpisodeLength.sum": {
+            "value": 4936.0,
+            "min": 4246.0,
+            "max": 5345.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.SuccessByBand.Lower.Moving.mean": {
+            "value": 1.0,
+            "min": 0.75,
+            "max": 1.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.SuccessByBand.Lower.Moving.sum": {
+            "value": 4.0,
+            "min": 2.0,
+            "max": 5.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CaptureSeconds.Lower.Moving.mean": {
+            "value": 19.380252838134766,
+            "min": 11.860090017318726,
+            "max": 32.873895009358726,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CaptureSeconds.Lower.Moving.sum": {
+            "value": 77.52101135253906,
+            "min": 38.96051025390625,
+            "max": 141.18227767944336,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.ObstacleImpacts.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.ObstacleImpacts.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CollisionTerminated.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CollisionTerminated.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.Timeout.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.05,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.Timeout.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.TotalReward.mean": {
+            "value": 2.2894223233064017,
+            "min": 2.172241644859314,
+            "max": 2.7964004278182983,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.TotalReward.sum": {
+            "value": 54.94613575935364,
+            "min": 42.662397384643555,
+            "max": 58.894962191581726,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CollisionReward.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CollisionReward.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.ObstacleDifficulty.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.ObstacleDifficulty.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.EfficiencyReward.mean": {
+            "value": 0.20687491175097725,
+            "min": 0.1429909374564886,
+            "max": 0.3937184090415637,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.EfficiencyReward.sum": {
+            "value": 4.964997882023454,
+            "min": 2.859818749129772,
+            "max": 7.405024833977222,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.MeanSpeed.Lower.Moving.mean": {
+            "value": 1.0950471758842468,
+            "min": 0.9753086119890213,
+            "max": 1.184526006380717,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.MeanSpeed.Lower.Moving.sum": {
+            "value": 4.380188703536987,
+            "min": 2.185529053211212,
+            "max": 5.723521828651428,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.SpeedDeviation.mean": {
+            "value": 0.3978276575605075,
+            "min": 0.365062501695421,
+            "max": 0.41038309410214424,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.SpeedDeviation.sum": {
+            "value": 9.547863781452179,
+            "min": 5.854342848062515,
+            "max": 10.630264222621918,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.PeakAcceleration.mean": {
+            "value": 1.6261724432309468,
+            "min": 1.179987269639969,
+            "max": 3.557947698093596,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.PeakAcceleration.sum": {
+            "value": 39.028138637542725,
+            "min": 19.29826271533966,
+            "max": 74.71690165996552,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.ObstacleContacts.mean": {
+            "value": 0.041666666666666664,
+            "min": 0.0,
+            "max": 0.16666666666666666,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.ObstacleContacts.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 4.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.AbruptActions.mean": {
+            "value": 4.916666666666667,
+            "min": 3.84,
+            "max": 8.105263157894736,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.AbruptActions.sum": {
+            "value": 118.0,
+            "min": 96.0,
+            "max": 174.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.Success.mean": {
+            "value": 1.0,
+            "min": 0.95,
+            "max": 1.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.Success.sum": {
+            "value": 24.0,
+            "min": 16.0,
+            "max": 26.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.Success.Down.mean": {
+            "value": 1.0,
+            "min": 0.8,
+            "max": 1.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.Success.Down.sum": {
+            "value": 5.0,
+            "min": 1.0,
+            "max": 9.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.TrainingStage.mean": {
+            "value": -1.0,
+            "min": -1.0,
+            "max": -1.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.TrainingStage.sum": {
+            "value": -24.0,
+            "min": -26.0,
+            "max": -16.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.EpisodeSeconds.mean": {
+            "value": 20.667786101500194,
+            "min": 19.73179945578942,
+            "max": 28.760467529296875,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.EpisodeSeconds.sum": {
+            "value": 496.02686643600464,
+            "min": 426.386332988739,
+            "max": 537.0675430297852,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.ApproachReward.mean": {
+            "value": 1.1015862226486206,
+            "min": 1.0038736632466316,
+            "max": 1.5156669600142374,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.ApproachReward.sum": {
+            "value": 26.438069343566895,
+            "min": 22.065819695591927,
+            "max": 29.101693153381348,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.HeightReward.mean": {
+            "value": -0.011840808030683547,
+            "min": -0.10873266277485527,
+            "max": -0.008031720062717795,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.HeightReward.sum": {
+            "value": -0.28417939273640513,
+            "min": -1.9457517508417368,
+            "max": -0.1606344012543559,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.HeadingReward.mean": {
+            "value": 0.013263711603940465,
+            "min": 0.010261872933417755,
+            "max": 0.026909856712384345,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.HeadingReward.sum": {
+            "value": 0.31832907849457115,
+            "min": 0.19497558573493734,
+            "max": 0.5868374452693388,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.PathReward.mean": {
+            "value": 0.12958963223112127,
+            "min": 0.10988327268172395,
+            "max": 0.1985637183663332,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.PathReward.sum": {
+            "value": 3.1101511735469103,
+            "min": 2.239943377673626,
+            "max": 3.824040981940925,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.MeanPathDeviation.mean": {
+            "value": 0.460364529848448,
+            "min": 0.3942850599150089,
+            "max": 0.957647912640823,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.MeanPathDeviation.sum": {
+            "value": 11.048748716362752,
+            "min": 8.513516089413315,
+            "max": 19.958000998944044,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.PeakPathDeviation.mean": {
+            "value": 0.8644945248088334,
+            "min": 0.7354942796751857,
+            "max": 1.7833020195830613,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.PeakPathDeviation.sum": {
+            "value": 20.747868595412,
+            "min": 14.709885593503714,
+            "max": 34.36549539770931,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.TerminalReward.mean": {
+            "value": 1.0,
+            "min": 0.9449999999254942,
+            "max": 1.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.TerminalReward.sum": {
+            "value": 24.0,
+            "min": 16.0,
+            "max": 26.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.TravelledMetres.mean": {
+            "value": 23.55168740948041,
+            "min": 22.06046823501587,
+            "max": 33.345810532569885,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.TravelledMetres.sum": {
+            "value": 565.2404978275299,
+            "min": 481.6086254119873,
+            "max": 622.634913444519,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Environment.CumulativeReward.mean": {
+            "value": 2.2627243349949517,
+            "min": 2.153241465091705,
+            "max": 2.779234353233786,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Environment.CumulativeReward.sum": {
+            "value": 54.305384039878845,
+            "min": 42.68511766195297,
+            "max": 57.6937792301178,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Policy.ExtrinsicReward.mean": {
+            "value": 2.2627243349949517,
+            "min": 2.153241465091705,
+            "max": 2.779234353233786,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Policy.ExtrinsicReward.sum": {
+            "value": 54.305384039878845,
+            "min": 42.68511766195297,
+            "max": 57.6937792301178,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.SuccessByBand.Upper.Static.mean": {
+            "value": 1.0,
+            "min": 0.75,
+            "max": 1.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.SuccessByBand.Upper.Static.sum": {
+            "value": 4.0,
+            "min": 2.0,
+            "max": 5.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CaptureSeconds.Upper.Static.mean": {
+            "value": 25.950403213500977,
+            "min": 13.51512610912323,
+            "max": 33.44724146525065,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CaptureSeconds.Upper.Static.sum": {
+            "value": 103.8016128540039,
+            "min": 43.94049119949341,
+            "max": 154.1625747680664,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.MeanSpeed.Upper.Static.mean": {
+            "value": 1.1767925918102264,
+            "min": 0.9779351353645325,
+            "max": 1.205342322587967,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.MeanSpeed.Upper.Static.sum": {
+            "value": 4.707170367240906,
+            "min": 2.1380019187927246,
+            "max": 5.932414531707764,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.Success.Up.mean": {
+            "value": 1.0,
+            "min": 0.8888888888888888,
+            "max": 1.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.Success.Up.sum": {
+            "value": 9.0,
+            "min": 5.0,
+            "max": 12.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.SuccessByBand.Lower.Static.mean": {
+            "value": 1.0,
+            "min": 0.6666666666666666,
+            "max": 1.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.SuccessByBand.Lower.Static.sum": {
+            "value": 3.0,
+            "min": 2.0,
+            "max": 5.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CaptureSeconds.Lower.Static.mean": {
+            "value": 27.573773701985676,
+            "min": 10.3800630569458,
+            "max": 36.60064697265625,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CaptureSeconds.Lower.Static.sum": {
+            "value": 82.72132110595703,
+            "min": 29.660297393798828,
+            "max": 145.7023811340332,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.MeanSpeed.Lower.Static.mean": {
+            "value": 1.1801542043685913,
+            "min": 0.9371322393417358,
+            "max": 1.2057057619094849,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.MeanSpeed.Lower.Static.sum": {
+            "value": 3.540462613105774,
+            "min": 2.2047592401504517,
+            "max": 5.8228126764297485,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.SuccessByBand.Middle.Moving.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.SuccessByBand.Middle.Moving.sum": {
+            "value": 4.0,
+            "min": 2.0,
+            "max": 5.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CaptureSeconds.Middle.Moving.mean": {
+            "value": 11.835102915763855,
+            "min": 11.306734720865885,
+            "max": 31.180522918701172,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CaptureSeconds.Middle.Moving.sum": {
+            "value": 47.34041166305542,
+            "min": 33.920204162597656,
+            "max": 126.60194396972656,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.MeanSpeed.Middle.Moving.mean": {
+            "value": 0.9155080765485764,
+            "min": 0.9155080765485764,
+            "max": 1.1870244145393372,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.MeanSpeed.Middle.Moving.sum": {
+            "value": 3.6620323061943054,
+            "min": 2.08038330078125,
+            "max": 5.837797284126282,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.SuccessByBand.Middle.Static.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.SuccessByBand.Middle.Static.sum": {
+            "value": 4.0,
+            "min": 2.0,
+            "max": 5.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CaptureSeconds.Middle.Static.mean": {
+            "value": 21.325297355651855,
+            "min": 13.220111846923828,
+            "max": 33.57391103108724,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CaptureSeconds.Middle.Static.sum": {
+            "value": 85.30118942260742,
+            "min": 26.440223693847656,
+            "max": 131.72206115722656,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.MeanSpeed.Middle.Static.mean": {
+            "value": 1.1092760115861893,
+            "min": 0.9251045823097229,
+            "max": 1.201870600382487,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.MeanSpeed.Middle.Static.sum": {
+            "value": 4.437104046344757,
+            "min": 2.0708547830581665,
+            "max": 5.736212491989136,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.SuccessByBand.Upper.Moving.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.SuccessByBand.Upper.Moving.sum": {
+            "value": 5.0,
+            "min": 2.0,
+            "max": 5.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CaptureSeconds.Upper.Moving.mean": {
+            "value": 19.86826400756836,
+            "min": 12.650099992752075,
+            "max": 31.547197977701824,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.CaptureSeconds.Upper.Moving.sum": {
+            "value": 99.3413200378418,
+            "min": 42.16039276123047,
+            "max": 122.98205184936523,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.MeanSpeed.Upper.Moving.mean": {
+            "value": 1.1152162551879883,
+            "min": 0.9859076291322708,
+            "max": 1.1923093398412068,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.MeanSpeed.Upper.Moving.sum": {
+            "value": 5.576081275939941,
+            "min": 2.351564884185791,
+            "max": 5.787660121917725,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Manatee.Success.Left.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 135
+        },
+        "ManateeLocomotionPursuit.Manatee.Success.Left.sum": {
+            "value": 3.0,
+            "min": 1.0,
+            "max": 8.0,
+            "count": 135
+        },
+        "ManateeLocomotionPursuit.Manatee.Success.Right.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 131
+        },
+        "ManateeLocomotionPursuit.Manatee.Success.Right.sum": {
+            "value": 4.0,
+            "min": 1.0,
+            "max": 7.0,
+            "count": 131
+        },
+        "ManateeLocomotionPursuit.Manatee.Success.Front.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 107
+        },
+        "ManateeLocomotionPursuit.Manatee.Success.Front.sum": {
+            "value": 6.0,
+            "min": 1.0,
+            "max": 6.0,
+            "count": 107
+        },
+        "ManateeLocomotionPursuit.IsTraining.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.IsTraining.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 139
+        },
+        "ManateeLocomotionPursuit.Losses.PolicyLoss.mean": {
+            "value": 0.03200275305425748,
+            "min": 0.02651536251081173,
+            "max": 0.045049251874540154,
+            "count": 83
+        },
+        "ManateeLocomotionPursuit.Losses.PolicyLoss.sum": {
+            "value": 0.03200275305425748,
+            "min": 0.02651536251081173,
+            "max": 0.045049251874540154,
+            "count": 83
+        },
+        "ManateeLocomotionPursuit.Losses.ValueLoss.mean": {
+            "value": 0.0018539347778035638,
+            "min": 0.0012308602478393975,
+            "max": 0.003734589818729243,
+            "count": 83
+        },
+        "ManateeLocomotionPursuit.Losses.ValueLoss.sum": {
+            "value": 0.0018539347778035638,
+            "min": 0.0012308602478393975,
+            "max": 0.003734589818729243,
+            "count": 83
+        },
+        "ManateeLocomotionPursuit.Policy.LearningRate.mean": {
+            "value": 8.205997265000129e-07,
+            "min": 8.205997265000129e-07,
+            "max": 0.00010290111569965001,
+            "count": 83
+        },
+        "ManateeLocomotionPursuit.Policy.LearningRate.sum": {
+            "value": 8.205997265000129e-07,
+            "min": 8.205997265000129e-07,
+            "max": 0.00010290111569965001,
+            "count": 83
+        },
+        "ManateeLocomotionPursuit.Policy.Epsilon.mean": {
+            "value": 0.10027350000000002,
+            "min": 0.10027350000000002,
+            "max": 0.13430034999999999,
+            "count": 83
+        },
+        "ManateeLocomotionPursuit.Policy.Epsilon.sum": {
+            "value": 0.10027350000000002,
+            "min": 0.10027350000000002,
+            "max": 0.13430034999999999,
+            "count": 83
+        },
+        "ManateeLocomotionPursuit.Policy.Beta.mean": {
+            "value": 2.3647650000000217e-05,
+            "min": 2.3647650000000217e-05,
+            "max": 0.0017215874650000002,
+            "count": 83
+        },
+        "ManateeLocomotionPursuit.Policy.Beta.sum": {
+            "value": 2.3647650000000217e-05,
+            "min": 2.3647650000000217e-05,
+            "max": 0.0017215874650000002,
+            "count": 83
+        }
+    },
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1793683356",
+        "python_version": "3.10.12 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 19:01:18) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "Assets\\Manatee\\MLAgents\\Tools\\train_manatee.py Assets\\Manatee\\MLAgents\\Configs\\ManateeLocomotion.pursuit.yaml --run-id=manatee-height-pursuit-01 --resume",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.14.1+cpu",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1793690987"
+    },
+    "total": 7631.1058936000045,
+    "count": 1,
+    "self": 0.016473100025905296,
+    "children": {
+        "run_training.setup": {
+            "total": 0.16334919998189434,
+            "count": 1,
+            "self": 0.16334919998189434
+        },
+        "TrainerController.start_learning": {
+            "total": 7630.926071299997,
+            "count": 1,
+            "self": 14.778494409343693,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 12.646340599982068,
+                    "count": 1,
+                    "self": 12.646340599982068
+                },
+                "TrainerController.advance": {
+                    "total": 7603.448738290637,
+                    "count": 696674,
+                    "self": 14.289447608636692,
+                    "children": {
+                        "env_step": {
+                            "total": 7418.267313194694,
+                            "count": 696674,
+                            "self": 6869.790193099005,
+                            "children": {
+                                "SubprocessEnvManager._take_step": {
+                                    "total": 538.3204931084474,
+                                    "count": 696674,
+                                    "self": 38.679364010487916,
+                                    "children": {
+                                        "TorchPolicy.evaluate": {
+                                            "total": 499.6411290979595,
+                                            "count": 694282,
+                                            "self": 499.6411290979595
+                                        }
+                                    }
+                                },
+                                "workers": {
+                                    "total": 10.156626987241907,
+                                    "count": 696674,
+                                    "self": 0.0,
+                                    "children": {
+                                        "worker_root": {
+                                            "total": 7602.594293602277,
+                                            "count": 696674,
+                                            "is_parallel": true,
+                                            "self": 1391.855560698983,
+                                            "children": {
+                                                "steps_from_proto": {
+                                                    "total": 0.0065454000141471624,
+                                                    "count": 1,
+                                                    "is_parallel": true,
+                                                    "self": 0.00013420000323094428,
+                                                    "children": {
+                                                        "_process_rank_one_or_two_observation": {
+                                                            "total": 0.006411200010916218,
+                                                            "count": 2,
+                                                            "is_parallel": true,
+                                                            "self": 0.006411200010916218
+                                                        }
+                                                    }
+                                                },
+                                                "UnityEnvironment.step": {
+                                                    "total": 6210.732187503279,
+                                                    "count": 696674,
+                                                    "is_parallel": true,
+                                                    "self": 50.63471279031364,
+                                                    "children": {
+                                                        "UnityEnvironment._generate_step_input": {
+                                                            "total": 40.59099648965639,
+                                                            "count": 696674,
+                                                            "is_parallel": true,
+                                                            "self": 40.59099648965639
+                                                        },
+                                                        "communicator.exchange": {
+                                                            "total": 6005.165591611556,
+                                                            "count": 696674,
+                                                            "is_parallel": true,
+                                                            "self": 6005.165591611556
+                                                        },
+                                                        "steps_from_proto": {
+                                                            "total": 114.34088661175338,
+                                                            "count": 696674,
+                                                            "is_parallel": true,
+                                                            "self": 56.144529212557245,
+                                                            "children": {
+                                                                "_process_rank_one_or_two_observation": {
+                                                                    "total": 58.19635739919613,
+                                                                    "count": 1393348,
+                                                                    "is_parallel": true,
+                                                                    "self": 58.19635739919613
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        "trainer_advance": {
+                            "total": 170.89197748730658,
+                            "count": 696674,
+                            "self": 16.658398994477466,
+                            "children": {
+                                "process_trajectory": {
+                                    "total": 46.366711492824834,
+                                    "count": 696674,
+                                    "self": 45.37645069282735,
+                                    "children": {
+                                        "RLTrainer._checkpoint": {
+                                            "total": 0.9902607999974862,
+                                            "count": 14,
+                                            "self": 0.9902607999974862
+                                        }
+                                    }
+                                },
+                                "_update_policy": {
+                                    "total": 107.86686700000428,
+                                    "count": 83,
+                                    "self": 80.00638049928239,
+                                    "children": {
+                                        "TorchPPOOptimizer.update": {
+                                            "total": 27.86048650072189,
+                                            "count": 3984,
+                                            "self": 27.86048650072189
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "trainer_threads": {
+                    "total": 1.100008375942707e-06,
+                    "count": 1,
+                    "self": 1.100008375942707e-06
+                },
+                "TrainerController._save_models": {
+                    "total": 0.052496900025289506,
+                    "count": 1,
+                    "self": 0.02130530000431463,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.031191600020974874,
+                            "count": 1,
+                            "self": 0.031191600020974874
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

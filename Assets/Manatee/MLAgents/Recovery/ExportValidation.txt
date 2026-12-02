@@ -1,0 +1,7 @@
+PASS: strict load of all policy/optimizer modules at step 49950.
+PASS: full ML-Agents save_checkpoint and legacy ONNX export.
+PASS: onnx.checker and 25 observation/5 continuous action shapes.
+PASS: source checkpoint SHA256 unchanged: fa7101b4002f12d5996cb1546e5bf2faa62702975d17ed4e820ebdb0d4fb1573
+Inputs: [('obs_0', ['batch', 25])]
+Outputs: [('version_number', [1]), ('memory_size', [1]), ('continuous_actions', ['batch', 5]), ('continuous_action_output_shape', [1]), ('deterministic_continuous_actions', ['Divdeterministic_continuous_actions_dim_0', 5])]
+Unity inference and continued training not executed.

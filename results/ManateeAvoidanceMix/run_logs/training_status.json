@@ -1,0 +1,65 @@
+{
+    "ManateeObstacleAvoidance": {
+        "checkpoints": [
+            {
+                "steps": 849816,
+                "file_path": "results\\ManateeAvoidanceMix\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-849816.onnx",
+                "reward": 0.8380181267857552,
+                "creation_time": 1793829281.6825142,
+                "auxillary_file_paths": [
+                    "results\\ManateeAvoidanceMix\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-849816.pt"
+                ]
+            },
+            {
+                "steps": 899870,
+                "file_path": "results\\ManateeAvoidanceMix\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-899870.onnx",
+                "reward": 1.0666492521762847,
+                "creation_time": 1793829603.2211223,
+                "auxillary_file_paths": [
+                    "results\\ManateeAvoidanceMix\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-899870.pt"
+                ]
+            },
+            {
+                "steps": 949912,
+                "file_path": "results\\ManateeAvoidanceMix\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-949912.onnx",
+                "reward": 0.40469950437545776,
+                "creation_time": 1793829923.9144423,
+                "auxillary_file_paths": [
+                    "results\\ManateeAvoidanceMix\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-949912.pt"
+                ]
+            },
+            {
+                "steps": 999795,
+                "file_path": "results\\ManateeAvoidanceMix\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-999795.onnx",
+                "reward": 0.2659921534359455,
+                "creation_time": 1793830245.8377733,
+                "auxillary_file_paths": [
+                    "results\\ManateeAvoidanceMix\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-999795.pt"
+                ]
+            },
+            {
+                "steps": 1000051,
+                "file_path": "results\\ManateeAvoidanceMix\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-1000051.onnx",
+                "reward": 0.2659921534359455,
+                "creation_time": 1793830245.8867996,
+                "auxillary_file_paths": [
+                    "results\\ManateeAvoidanceMix\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-1000051.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1000051,
+            "file_path": "results\\ManateeAvoidanceMix\\ManateeObstacleAvoidance.onnx",
+            "reward": 0.2659921534359455,
+            "creation_time": 1793830245.8867996,
+            "auxillary_file_paths": [
+                "results\\ManateeAvoidanceMix\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-1000051.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.14.1+cpu"
+    }
+}

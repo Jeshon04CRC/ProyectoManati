@@ -1,0 +1,57 @@
+# Joint locomotion, vision and hearing. 76 vector observations + existing ray sensors; 8 continuous actions.
+# Start from scratch with a NEW run-id. Old ONNX/checkpoints are incompatible.
+behaviors:
+  ManateeLocomotionAudioVisual:
+    trainer_type: ppo
+    hyperparameters:
+      # Larger minibatches reduce noise between continuous-action updates.
+      batch_size: 512
+      # Sixteen minibatches per pass collect more varied samples and delay the first update.
+      buffer_size: 8192
+      learning_rate: 0.0003
+      # Initial exploration setting. Review entropy and success curves before tuning.
+      beta: 0.005
+      epsilon: 0.2
+      lambd: 0.95
+      num_epoch: 3
+      learning_rate_schedule: linear
+    network_settings:
+      # The agent scales its observations. Keep the existing architecture without recurrent memory.
+      normalize: false
+      hidden_units: 256
+      num_layers: 3
+    reward_signals:
+      extrinsic:
+        # Use a longer reward horizon for captures that take several seconds.
+        # At one decision every 0.1 s, the 10-second discount is gamma^100, about 0.606 (previously 0.366).
+        gamma: 0.995
+        strength: 1.0
+    # Experience budget in trainer steps. Review the learning curves before increasing it.
+    max_steps: 1000000
+    # A rollout horizon of about 25.6 simulated seconds at dt=.02 and DecisionPeriod=5.
+    # At the rollout boundary, PPO bootstraps the remaining value.
+    time_horizon: 256
+    # Log TensorBoard summaries more often. Episode-level records are written to CSV.
+    summary_freq: 5000
+    checkpoint_interval: 50000
+    keep_checkpoints: 5
+
+
+environment_parameters:
+  # Sample a task after each episode. In 42% of cases, the agent resumes target pursuit.
+  rule_activity_interval: 1
+  rule_lettuce_probability: 0.16
+  rule_grass_probability: 0.14
+  rule_breath_probability: 0.16
+  rule_rest_probability: 0.12
+  # Rules drive breathing and rest. A fixed interest acts as a separate navigation objective.
+  breath_episode_probability: 0.0
+  rest_episode_probability: 0.0
+  interest_episode_probability: 0.20
+
+engine_settings:
+  time_scale: 15
+
+env_settings:
+  seed: 187
+

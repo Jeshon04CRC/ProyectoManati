@@ -1,0 +1,68 @@
+{
+    "approach_stage": {
+        "lesson_num": 1
+    },
+    "ManateeLocomotion": {
+        "checkpoints": [
+            {
+                "steps": 149949,
+                "file_path": "results\\manatee-progressive-01\\ManateeLocomotion\\ManateeLocomotion-149949.onnx",
+                "reward": -0.15663644671440125,
+                "creation_time": 1793197621.871415,
+                "auxillary_file_paths": [
+                    "results\\manatee-progressive-01\\ManateeLocomotion\\ManateeLocomotion-149949.pt"
+                ]
+            },
+            {
+                "steps": 199993,
+                "file_path": "results\\manatee-progressive-01\\ManateeLocomotion\\ManateeLocomotion-199993.onnx",
+                "reward": 0.12638342380523682,
+                "creation_time": 1793198197.393787,
+                "auxillary_file_paths": [
+                    "results\\manatee-progressive-01\\ManateeLocomotion\\ManateeLocomotion-199993.pt"
+                ]
+            },
+            {
+                "steps": 249887,
+                "file_path": "results\\manatee-progressive-01\\ManateeLocomotion\\ManateeLocomotion-249887.onnx",
+                "reward": -0.36454029381275177,
+                "creation_time": 1793198794.872779,
+                "auxillary_file_paths": [
+                    "results\\manatee-progressive-01\\ManateeLocomotion\\ManateeLocomotion-249887.pt"
+                ]
+            },
+            {
+                "steps": 299856,
+                "file_path": "results\\manatee-progressive-01\\ManateeLocomotion\\ManateeLocomotion-299856.onnx",
+                "reward": -0.3469683602452278,
+                "creation_time": 1793199318.303684,
+                "auxillary_file_paths": [
+                    "results\\manatee-progressive-01\\ManateeLocomotion\\ManateeLocomotion-299856.pt"
+                ]
+            },
+            {
+                "steps": 304958,
+                "file_path": "results\\manatee-progressive-01\\ManateeLocomotion\\ManateeLocomotion-304958.onnx",
+                "reward": 0.027068925911889356,
+                "creation_time": 1793199351.3566442,
+                "auxillary_file_paths": [
+                    "results\\manatee-progressive-01\\ManateeLocomotion\\ManateeLocomotion-304958.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 304958,
+            "file_path": "results\\manatee-progressive-01\\ManateeLocomotion.onnx",
+            "reward": 0.027068925911889356,
+            "creation_time": 1793199351.3566442,
+            "auxillary_file_paths": [
+                "results\\manatee-progressive-01\\ManateeLocomotion\\ManateeLocomotion-304958.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.14.1+cpu"
+    }
+}

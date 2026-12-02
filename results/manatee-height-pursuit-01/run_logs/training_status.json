@@ -1,0 +1,65 @@
+{
+    "ManateeLocomotionPursuit": {
+        "checkpoints": [
+            {
+                "steps": 1849872,
+                "file_path": "results\\manatee-height-pursuit-01\\ManateeLocomotionPursuit\\ManateeLocomotionPursuit-1849872.onnx",
+                "reward": 2.2680437673221934,
+                "creation_time": 1793689338.762569,
+                "auxillary_file_paths": [
+                    "results\\manatee-height-pursuit-01\\ManateeLocomotionPursuit\\ManateeLocomotionPursuit-1849872.pt"
+                ]
+            },
+            {
+                "steps": 1899950,
+                "file_path": "results\\manatee-height-pursuit-01\\ManateeLocomotionPursuit\\ManateeLocomotionPursuit-1899950.onnx",
+                "reward": 2.3681296006492945,
+                "creation_time": 1793689886.8709967,
+                "auxillary_file_paths": [
+                    "results\\manatee-height-pursuit-01\\ManateeLocomotionPursuit\\ManateeLocomotionPursuit-1899950.pt"
+                ]
+            },
+            {
+                "steps": 1949896,
+                "file_path": "results\\manatee-height-pursuit-01\\ManateeLocomotionPursuit\\ManateeLocomotionPursuit-1949896.onnx",
+                "reward": 2.4741806496273386,
+                "creation_time": 1793690441.9148817,
+                "auxillary_file_paths": [
+                    "results\\manatee-height-pursuit-01\\ManateeLocomotionPursuit\\ManateeLocomotionPursuit-1949896.pt"
+                ]
+            },
+            {
+                "steps": 1999894,
+                "file_path": "results\\manatee-height-pursuit-01\\ManateeLocomotionPursuit\\ManateeLocomotionPursuit-1999894.onnx",
+                "reward": 2.336181553510519,
+                "creation_time": 1793690987.693531,
+                "auxillary_file_paths": [
+                    "results\\manatee-height-pursuit-01\\ManateeLocomotionPursuit\\ManateeLocomotionPursuit-1999894.pt"
+                ]
+            },
+            {
+                "steps": 2000016,
+                "file_path": "results\\manatee-height-pursuit-01\\ManateeLocomotionPursuit\\ManateeLocomotionPursuit-2000016.onnx",
+                "reward": 2.3255768837752164,
+                "creation_time": 1793690987.7316928,
+                "auxillary_file_paths": [
+                    "results\\manatee-height-pursuit-01\\ManateeLocomotionPursuit\\ManateeLocomotionPursuit-2000016.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 2000016,
+            "file_path": "results\\manatee-height-pursuit-01\\ManateeLocomotionPursuit.onnx",
+            "reward": 2.3255768837752164,
+            "creation_time": 1793690987.7316928,
+            "auxillary_file_paths": [
+                "results\\manatee-height-pursuit-01\\ManateeLocomotionPursuit\\ManateeLocomotionPursuit-2000016.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.14.1+cpu"
+    }
+}

@@ -1,0 +1,13 @@
+Runtime C# compile: PASS (Unity bundled Roslyn, existing project references).
+Editor verifier C# compile: PASS (same references plus newly compiled runtime assembly).
+Runtime output: 60928 bytes; verifier output: 15360 bytes. Temporary binaries removed after verification.
+Unity 6000.3.16f1 batch execution: NOT RUN to completion. Two startup attempts exited 1 before compilation/executeMethod.
+Pure gait and structural contract tests: PASS; see StaticResults.txt.
+Play Mode physics, rig visual inspection, ONNX inference, training, Quest CPU/GC: UNVERIFIED.
+Follow-up pose changes: runtime C# compilation PASS, temporary assembly 62464 bytes. Recovery math checks PASS; visual rig/Play Mode acceptance remains UNVERIFIED.
+Torso/tail follow-up: runtime C# compilation PASS (63488-byte temporary assembly). Visual acceptance in Unity remains UNVERIFIED.
+Target box/pursuit: runtime and Editor C# compilation PASS; existing static tests and scene reference checks PASS. Added target containment/speed tests are UNEXECUTED in Unity.
+Reward/contact/metrics follow-up: runtime compilation PASS (71680 bytes); Editor compilation PASS (22528 bytes). Static contract/scene references PASS. Added episode reward tests UNEXECUTED in Unity.
+Coordinated approach 2026-10-28: runtime C# PASS (73728 bytes), Editor C# PASS (22528 bytes), production shaping math/contract checks PASS, fine-tuning YAML CLI parse PASS. Learned behavior and visual result remain unverified in Unity.
+Progressive capture: runtime/editor compilation PASS (77824/25088 bytes); 4004 lesson samples and existing math/25-5 checks PASS; curriculum parsed by installed ML-Agents. Unity batch exited during startup with licensing handshake error; Play Mode tests and learning UNVERIFIED. See ProgressiveTraining.md.
+2026-10-29 full-box/Inspector fix: runtime and editor Roslyn compilation PASS; 12000 production box samples and existing static contract checks PASS; all 1103 previously recorded serialized files unchanged. Unity batch exited at startup before tests; reload/Play verification remains pending. See SpawnAndInspectorFix.md.

@@ -1,0 +1,71 @@
+# Stage 4 - Activities "Mixed" (run id ManatiActividadesMixed01) = THE MODEL USED BY THE PROJECT.
+# Scene 01_LocomotionTraining with the Mixed arena active, initialized from ManatiActividadesObstacle01.
+# Its export is Assets/Manatee/MLAgents/Models/ManateeActivitiesMixed01.onnx.
+behaviors:
+  ManateeLocomotionAudioVisual:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 512
+      buffer_size: 8192
+      learning_rate: 0.000075
+      beta: 0.005
+      epsilon: 0.2
+      lambd: 0.95
+      num_epoch: 3
+      learning_rate_schedule: linear
+    network_settings:
+      normalize: false
+      hidden_units: 256
+      num_layers: 3
+    reward_signals:
+      extrinsic:
+        gamma: 0.997
+        strength: 1.0
+    max_steps: 1000000
+    time_horizon: 256
+    summary_freq: 2500
+    checkpoint_interval: 10000
+    keep_checkpoints: 5
+
+environment_parameters:
+  rule_activity_interval: 1
+  rule_lettuce_probability: 0.16
+  lettuce_pickup_radius: 0.90
+  rule_grass_probability: 0.14
+  rule_breath_probability: 0.0
+  rule_rest_probability: 0.08
+  breath_lesson: 0
+  breath_episode_probability: 0.25
+  breath_delay_min_seconds: 3.0
+  breath_delay_max_seconds: 8.0
+  breath_column_radius: 1.30
+  breath_progress_budget: 0.18
+  breath_ascent_reward_per_metre: 0.08
+  breath_ascent_reward_cap: 0.24
+  breath_lateral_cost_per_metre: 0.035
+  breath_complete_reward: 0.15
+  breath_timeout_seconds: 36
+  rest_episode_probability: 0.15
+  interest_episode_probability: 0.20
+  navigation_progress_budget: 0.50
+  food_alignment_budget: 0.22
+  food_capture_reward: 1.25
+  task_time_cost_per_second: 0.006
+  task_moving_time_multiplier: 1.25
+  task_failure_cost: 0.65
+  task_action_change_cost: 0.002
+  task_excess_travel_cost_per_metre: 0.012
+  turn_excess_cost_per_radian: 0.075
+  steering_reversal_cost: 0.008
+  tail_high_effort_cost_per_second: 0.032
+  attention_reward_fraction: 0.15
+
+checkpoint_settings:
+  run_id: ManatiActividadesMixed01
+  initialize_from: ManatiActividadesObstacle01
+
+env_settings:
+  seed: 187
+
+engine_settings:
+  time_scale: 15

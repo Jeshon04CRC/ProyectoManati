@@ -1,0 +1,65 @@
+{
+    "ManateeObstacleAvoidance": {
+        "checkpoints": [
+            {
+                "steps": 3849750,
+                "file_path": "results\\DescensoMarcha01\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-3849750.onnx",
+                "reward": 2.029369515180588,
+                "creation_time": 1794862515.2829595,
+                "auxillary_file_paths": [
+                    "results\\DescensoMarcha01\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-3849750.pt"
+                ]
+            },
+            {
+                "steps": 3899924,
+                "file_path": "results\\DescensoMarcha01\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-3899924.onnx",
+                "reward": 1.4590917006134987,
+                "creation_time": 1794862908.8650994,
+                "auxillary_file_paths": [
+                    "results\\DescensoMarcha01\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-3899924.pt"
+                ]
+            },
+            {
+                "steps": 3949963,
+                "file_path": "results\\DescensoMarcha01\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-3949963.onnx",
+                "reward": 1.26795613931285,
+                "creation_time": 1794863539.704431,
+                "auxillary_file_paths": [
+                    "results\\DescensoMarcha01\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-3949963.pt"
+                ]
+            },
+            {
+                "steps": 3999777,
+                "file_path": "results\\DescensoMarcha01\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-3999777.onnx",
+                "reward": 1.3680604998022319,
+                "creation_time": 1794864761.6708264,
+                "auxillary_file_paths": [
+                    "results\\DescensoMarcha01\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-3999777.pt"
+                ]
+            },
+            {
+                "steps": 4000033,
+                "file_path": "results\\DescensoMarcha01\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-4000033.onnx",
+                "reward": 1.3680604998022319,
+                "creation_time": 1794864761.7372031,
+                "auxillary_file_paths": [
+                    "results\\DescensoMarcha01\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-4000033.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 4000033,
+            "file_path": "results\\DescensoMarcha01\\ManateeObstacleAvoidance.onnx",
+            "reward": 1.3680604998022319,
+            "creation_time": 1794864761.7372031,
+            "auxillary_file_paths": [
+                "results\\DescensoMarcha01\\ManateeObstacleAvoidance\\ManateeObstacleAvoidance-4000033.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.14.1+cpu"
+    }
+}

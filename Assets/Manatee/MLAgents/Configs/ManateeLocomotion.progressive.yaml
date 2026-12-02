@@ -1,0 +1,66 @@
+# Progressive capture curriculum; use updated training scene and a NEW run-id.
+# Architecture and 25/5 contract retained. One million steps is a budget, not a success guarantee.
+behaviors:
+  ManateeLocomotion:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 512
+      buffer_size: 8192
+      learning_rate: 0.0003
+      beta: 0.005
+      epsilon: 0.2
+      lambd: 0.95
+      num_epoch: 3
+      learning_rate_schedule: linear
+    network_settings:
+      normalize: false
+      hidden_units: 128
+      num_layers: 2
+    reward_signals:
+      extrinsic:
+        gamma: 0.995
+        strength: 1.0
+    max_steps: 1000000
+    time_horizon: 256
+    summary_freq: 5000
+    checkpoint_interval: 50000
+    keep_checkpoints: 5
+
+
+#engine_settings:
+#  time_scale: 1
+
+
+
+environment_parameters:
+  approach_stage:
+    curriculum:
+      - name: Front
+        completion_criteria:
+          measure: reward
+          behavior: ManateeLocomotion
+          signal_smoothing: true
+          min_lesson_length: 100
+          threshold: 0.8
+          require_reset: true
+        value: 0.0
+      - name: Height
+        completion_criteria:
+          measure: reward
+          behavior: ManateeLocomotion
+          signal_smoothing: true
+          min_lesson_length: 100
+          threshold: 0.8
+          require_reset: true
+        value: 1.0
+      - name: Sides
+        completion_criteria:
+          measure: reward
+          behavior: ManateeLocomotion
+          signal_smoothing: true
+          min_lesson_length: 100
+          threshold: 0.8
+          require_reset: true
+        value: 2.0
+      - name: Combined
+        value: 3.0

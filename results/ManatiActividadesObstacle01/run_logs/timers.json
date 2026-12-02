@@ -1,0 +1,1616 @@
+{
+    "name": "root",
+    "gauges": {
+        "ManateeLocomotionAudioVisual.Policy.Entropy.mean": {
+            "value": 1.3136436939239502,
+            "min": 1.3136407136917114,
+            "max": 1.3176056146621704,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Policy.Entropy.sum": {
+            "value": 3468.019287109375,
+            "min": 2953.96044921875,
+            "max": 3626.90869140625,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Locomotion.FloorTargetFraction.mean": {
+            "value": 0.2,
+            "min": 0.0,
+            "max": 0.3333333333333333,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Locomotion.FloorTargetFraction.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 2.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Breathing.SurfaceConfigured.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 395
+        },
+        "ManateeLocomotionAudioVisual.Breathing.SurfaceConfigured.sum": {
+            "value": 4.0,
+            "min": 1.0,
+            "max": 7.0,
+            "count": 395
+        },
+        "ManateeLocomotionAudioVisual.Attention.ReachableErrorDeg.mean": {
+            "value": 11.205781445239289,
+            "min": 9.822601018594005,
+            "max": 14.018324059765384,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.ReachableErrorDeg.sum": {
+            "value": 147759.43413692527,
+            "min": 120467.15359834023,
+            "max": 178638.10552005842,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.AccelerationDegS2.mean": {
+            "value": 46.136425125915665,
+            "min": 35.95112434889419,
+            "max": 57.50724467451747,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.AccelerationDegS2.sum": {
+            "value": 608354.901710324,
+            "min": 427018.8145803772,
+            "max": 736326.7557995543,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.LimitEffort.mean": {
+            "value": 0.07295544764749995,
+            "min": 0.04454946409593603,
+            "max": 0.08559036233218166,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.LimitEffort.sum": {
+            "value": 961.9905326799344,
+            "min": 560.4768077909712,
+            "max": 1097.6279231449007,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.LimitViolations.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.LimitViolations.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.RawErrorDeg.mean": {
+            "value": 27.190103249230248,
+            "min": 21.179926008121317,
+            "max": 31.123242634045194,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.RawErrorDeg.sum": {
+            "value": 150089.36993575096,
+            "min": 122531.16463276744,
+            "max": 237705.49189600348,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.WithinReachableTolerance.mean": {
+            "value": 0.19420289855072465,
+            "min": 0.03214182761602767,
+            "max": 0.3519261149592903,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.WithinReachableTolerance.sum": {
+            "value": 1072.0,
+            "min": 223.0,
+            "max": 2896.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.rule_activity_interval.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.rule_activity_interval.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.rule_lettuce_probability.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.rule_lettuce_probability.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.lettuce_pickup_radius.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.lettuce_pickup_radius.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.rule_grass_probability.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.rule_grass_probability.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.rule_breath_probability.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.rule_breath_probability.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.rule_rest_probability.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.rule_rest_probability.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_lesson.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_lesson.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_episode_probability.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_episode_probability.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_delay_min_seconds.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_delay_min_seconds.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_delay_max_seconds.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_delay_max_seconds.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_column_radius.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_column_radius.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_progress_budget.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_progress_budget.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_ascent_reward_per_metre.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_ascent_reward_per_metre.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_ascent_reward_cap.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_ascent_reward_cap.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_lateral_cost_per_metre.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_lateral_cost_per_metre.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_complete_reward.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_complete_reward.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_timeout_seconds.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.breath_timeout_seconds.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.rest_episode_probability.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.rest_episode_probability.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.interest_episode_probability.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.interest_episode_probability.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.navigation_progress_budget.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.navigation_progress_budget.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.food_alignment_budget.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.food_alignment_budget.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.food_capture_reward.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.food_capture_reward.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.task_time_cost_per_second.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.task_time_cost_per_second.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.task_moving_time_multiplier.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.task_moving_time_multiplier.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.task_failure_cost.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.task_failure_cost.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.task_action_change_cost.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.task_action_change_cost.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.task_excess_travel_cost_per_metre.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.task_excess_travel_cost_per_metre.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.turn_excess_cost_per_radian.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.turn_excess_cost_per_radian.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.steering_reversal_cost.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.steering_reversal_cost.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.tail_high_effort_cost_per_second.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.tail_high_effort_cost_per_second.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.attention_reward_fraction.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.LessonNumber.attention_reward_fraction.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.RestErrorDeg.mean": {
+            "value": 11.78673395569692,
+            "min": 9.173800775408086,
+            "max": 12.96687360316958,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.RestErrorDeg.sum": {
+            "value": 90357.1025043726,
+            "min": 39699.091590732336,
+            "max": 97264.146374017,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.FirstFixationSeconds.mean": {
+            "value": 0.6507687211896365,
+            "min": 0.13565210884679918,
+            "max": 2.104457718630632,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Attention.FirstFixationSeconds.sum": {
+            "value": 16.919986750930548,
+            "min": 1.9599990025162697,
+            "max": 33.54005230218172,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Step.mean": {
+            "value": 999992.0,
+            "min": 2291.0,
+            "max": 999992.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Step.sum": {
+            "value": 999992.0,
+            "min": 2291.0,
+            "max": 999992.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Policy.ExtrinsicValueEstimate.mean": {
+            "value": -0.13490191102027893,
+            "min": -0.752743661403656,
+            "max": 0.07905039191246033,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Policy.ExtrinsicValueEstimate.sum": {
+            "value": -1.8886268138885498,
+            "min": -9.032923698425293,
+            "max": 1.0276551246643066,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.EpisodeLength.mean": {
+            "value": 475.8,
+            "min": 328.375,
+            "max": 700.6666666666666,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.EpisodeLength.sum": {
+            "value": 2379.0,
+            "min": 1856.0,
+            "max": 3296.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.TotalYawDegrees.mean": {
+            "value": 368.3748748779297,
+            "min": 223.92790603637695,
+            "max": 687.8073654174805,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.TotalYawDegrees.sum": {
+            "value": 1841.8743743896484,
+            "min": 1101.0018615722656,
+            "max": 3216.835494995117,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Breathing.EpisodeFraction.mean": {
+            "value": 0.2,
+            "min": 0.0,
+            "max": 0.75,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Breathing.EpisodeFraction.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 3.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Tail.MeanEffort.mean": {
+            "value": 0.7921865582466125,
+            "min": 0.6184175610542297,
+            "max": 0.9211436659097672,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Tail.MeanEffort.sum": {
+            "value": 3.9609327912330627,
+            "min": 2.1394888758659363,
+            "max": 6.381197452545166,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Tail.MeanCadence.mean": {
+            "value": 0.7613837599754334,
+            "min": 0.6938927471637726,
+            "max": 0.8092042952775955,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Tail.MeanCadence.sum": {
+            "value": 3.8069187998771667,
+            "min": 2.1728283166885376,
+            "max": 5.9027480483055115,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Tail.HighEffortFraction.mean": {
+            "value": 0.4886067509651184,
+            "min": 0.2086357444524765,
+            "max": 0.7572958320379257,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Tail.HighEffortFraction.sum": {
+            "value": 2.443033754825592,
+            "min": 0.899923525750637,
+            "max": 4.926012396812439,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.SuccessByBand.Lower.Moving.mean": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 254
+        },
+        "ManateeLocomotionAudioVisual.Manatee.SuccessByBand.Lower.Moving.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 2.0,
+            "count": 254
+        },
+        "ManateeLocomotionAudioVisual.Manatee.EfficiencyReward.mean": {
+            "value": -0.9813372611999511,
+            "min": -1.6186491549015045,
+            "max": -0.5763584692031145,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.EfficiencyReward.sum": {
+            "value": -4.906686305999756,
+            "min": -7.500662446022034,
+            "max": -3.1409568190574646,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.MeanSpeed.Lower.Moving.mean": {
+            "value": 0.44082924723625183,
+            "min": 0.21970075368881226,
+            "max": 0.6835224628448486,
+            "count": 254
+        },
+        "ManateeLocomotionAudioVisual.Manatee.MeanSpeed.Lower.Moving.sum": {
+            "value": 0.44082924723625183,
+            "min": 0.21970075368881226,
+            "max": 1.285821557044983,
+            "count": 254
+        },
+        "ManateeLocomotionAudioVisual.Manatee.SpeedDeviation.mean": {
+            "value": 0.22902498245239258,
+            "min": 0.13670304914315543,
+            "max": 0.2609708532691002,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.SpeedDeviation.sum": {
+            "value": 1.145124912261963,
+            "min": 0.41010914742946625,
+            "max": 1.7368017584085464,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.PeakAcceleration.mean": {
+            "value": 14.275242042541503,
+            "min": 0.7718119502067566,
+            "max": 29.422056674957275,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.PeakAcceleration.sum": {
+            "value": 71.37621021270752,
+            "min": 2.7303772568702698,
+            "max": 138.53241074085236,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.ObstacleContacts.mean": {
+            "value": 0.2,
+            "min": 0.0,
+            "max": 4.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.ObstacleContacts.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 20.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.AbruptActions.mean": {
+            "value": 7.6,
+            "min": 1.8333333333333333,
+            "max": 11.4,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.AbruptActions.sum": {
+            "value": 38.0,
+            "min": 11.0,
+            "max": 57.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.Success.mean": {
+            "value": 0.8,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.Success.sum": {
+            "value": 4.0,
+            "min": 0.0,
+            "max": 7.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.Success.Down.mean": {
+            "value": 0.75,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 392
+        },
+        "ManateeLocomotionAudioVisual.Manatee.Success.Down.sum": {
+            "value": 3.0,
+            "min": 0.0,
+            "max": 6.0,
+            "count": 392
+        },
+        "ManateeLocomotionAudioVisual.Manatee.TrainingStage.mean": {
+            "value": -1.0,
+            "min": -1.0,
+            "max": -1.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.TrainingStage.sum": {
+            "value": -5.0,
+            "min": -8.0,
+            "max": -3.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.EpisodeSeconds.mean": {
+            "value": 49.18093490600586,
+            "min": 33.96808671951294,
+            "max": 72.67956288655598,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.EpisodeSeconds.sum": {
+            "value": 245.9046745300293,
+            "min": 185.98349380493164,
+            "max": 347.8616752624512,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.ApproachReward.mean": {
+            "value": 0.4986852765083313,
+            "min": 0.30096302554011345,
+            "max": 0.8646231889724731,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.ApproachReward.sum": {
+            "value": 2.4934263825416565,
+            "min": 1.2038521021604538,
+            "max": 4.432533770799637,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.HeightReward.mean": {
+            "value": -0.030907221045345067,
+            "min": -0.203195421397686,
+            "max": 0.09046006901189685,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.HeightReward.sum": {
+            "value": -0.15453610522672534,
+            "min": -1.01597710698843,
+            "max": 0.4124696496874094,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.HeadingReward.mean": {
+            "value": -0.012398846051655709,
+            "min": -0.02468388332054019,
+            "max": -0.0019236246686584006,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.HeadingReward.sum": {
+            "value": -0.06199423025827855,
+            "min": -0.12341941660270095,
+            "max": -0.011541748011950403,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.PathReward.mean": {
+            "value": 0.038472370617091654,
+            "min": 0.005851738038472831,
+            "max": 0.07271291315555573,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.PathReward.sum": {
+            "value": 0.19236185308545828,
+            "min": 0.023406952153891325,
+            "max": 0.37327485531568527,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.MeanPathDeviation.mean": {
+            "value": 0.5914157858584076,
+            "min": 0.06510941730812192,
+            "max": 3.1545937299728393,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.MeanPathDeviation.sum": {
+            "value": 2.957078929292038,
+            "min": 0.3906565038487315,
+            "max": 15.772968649864197,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.PeakPathDeviation.mean": {
+            "value": 1.2256221791729331,
+            "min": 0.10419381999721129,
+            "max": 6.070046305656433,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.PeakPathDeviation.sum": {
+            "value": 6.1281108958646655,
+            "min": 0.6251629199832678,
+            "max": 28.17539691925049,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.TerminalReward.mean": {
+            "value": 0.7200000047683716,
+            "min": -0.6499999761581421,
+            "max": 1.1875,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.TerminalReward.sum": {
+            "value": 3.600000023841858,
+            "min": -2.5999999046325684,
+            "max": 7.75,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.TravelledMetres.mean": {
+            "value": 26.319164276123047,
+            "min": 17.202049827575685,
+            "max": 44.06181971232096,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.TravelledMetres.sum": {
+            "value": 131.59582138061523,
+            "min": 82.82401180267334,
+            "max": 191.34591960906982,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Avoidance.CollisionReward.mean": {
+            "value": -0.1,
+            "min": -2.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Avoidance.CollisionReward.sum": {
+            "value": -0.5,
+            "min": -10.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Avoidance.CleanCapture.High.mean": {
+            "value": 0.5,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 340
+        },
+        "ManateeLocomotionAudioVisual.Avoidance.CleanCapture.High.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 4.0,
+            "count": 340
+        },
+        "ManateeLocomotionAudioVisual.Environment.CumulativeReward.mean": {
+            "value": -1.0273604333400725,
+            "min": -3.5976962000131607,
+            "max": 0.05164271805967603,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Environment.CumulativeReward.sum": {
+            "value": -5.136802166700363,
+            "min": -17.776292353868484,
+            "max": 0.36149902641773224,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Policy.ExtrinsicReward.mean": {
+            "value": -1.0273604333400725,
+            "min": -3.5976962000131607,
+            "max": 0.05164271805967603,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Policy.ExtrinsicReward.sum": {
+            "value": -5.136802166700363,
+            "min": -17.776292353868484,
+            "max": 0.36149902641773224,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.SuccessByBand.Upper.Static.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 153
+        },
+        "ManateeLocomotionAudioVisual.Manatee.SuccessByBand.Upper.Static.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 2.0,
+            "count": 153
+        },
+        "ManateeLocomotionAudioVisual.Manatee.MeanSpeed.Upper.Static.mean": {
+            "value": 0.6747788786888123,
+            "min": 0.2502049505710602,
+            "max": 0.6815497875213623,
+            "count": 153
+        },
+        "ManateeLocomotionAudioVisual.Manatee.MeanSpeed.Upper.Static.sum": {
+            "value": 0.6747788786888123,
+            "min": 0.2502049505710602,
+            "max": 1.822677493095398,
+            "count": 153
+        },
+        "ManateeLocomotionAudioVisual.Manatee.Success.Up.mean": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 293
+        },
+        "ManateeLocomotionAudioVisual.Manatee.Success.Up.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 4.0,
+            "count": 293
+        },
+        "ManateeLocomotionAudioVisual.Manatee.SuccessByBand.Lower.Static.mean": {
+            "value": 0.5,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 366
+        },
+        "ManateeLocomotionAudioVisual.Manatee.SuccessByBand.Lower.Static.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 4.0,
+            "count": 366
+        },
+        "ManateeLocomotionAudioVisual.Manatee.CaptureSeconds.Lower.Static.mean": {
+            "value": 29.960494995117188,
+            "min": 5.559995174407959,
+            "max": 82.57815551757812,
+            "count": 244
+        },
+        "ManateeLocomotionAudioVisual.Manatee.CaptureSeconds.Lower.Static.sum": {
+            "value": 29.960494995117188,
+            "min": 5.559995174407959,
+            "max": 163.3831672668457,
+            "count": 244
+        },
+        "ManateeLocomotionAudioVisual.Manatee.MeanSpeed.Lower.Static.mean": {
+            "value": 0.559614360332489,
+            "min": 0.16247928142547607,
+            "max": 0.6806538105010986,
+            "count": 366
+        },
+        "ManateeLocomotionAudioVisual.Manatee.MeanSpeed.Lower.Static.sum": {
+            "value": 1.119228720664978,
+            "min": 0.16247928142547607,
+            "max": 2.723120003938675,
+            "count": 366
+        },
+        "ManateeLocomotionAudioVisual.Breathing.Placement.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 226
+        },
+        "ManateeLocomotionAudioVisual.Breathing.Placement.sum": {
+            "value": 2.0,
+            "min": 1.0,
+            "max": 4.0,
+            "count": 226
+        },
+        "ManateeLocomotionAudioVisual.Breathing.AscentMetres.mean": {
+            "value": 3.544419765472412,
+            "min": 1.9089021682739258,
+            "max": 5.734911918640137,
+            "count": 231
+        },
+        "ManateeLocomotionAudioVisual.Breathing.AscentMetres.sum": {
+            "value": 3.544419765472412,
+            "min": 1.9089021682739258,
+            "max": 12.592228889465332,
+            "count": 231
+        },
+        "ManateeLocomotionAudioVisual.Breathing.HorizontalMetres.mean": {
+            "value": 5.312614440917969,
+            "min": 3.2194812297821045,
+            "max": 7.597161293029785,
+            "count": 231
+        },
+        "ManateeLocomotionAudioVisual.Breathing.HorizontalMetres.sum": {
+            "value": 5.312614440917969,
+            "min": 3.2194812297821045,
+            "max": 14.785398006439209,
+            "count": 231
+        },
+        "ManateeLocomotionAudioVisual.Breathing.YawDegrees.mean": {
+            "value": 241.24551391601562,
+            "min": 214.80589294433594,
+            "max": 297.3744201660156,
+            "count": 231
+        },
+        "ManateeLocomotionAudioVisual.Breathing.YawDegrees.sum": {
+            "value": 241.24551391601562,
+            "min": 214.80589294433594,
+            "max": 779.0909271240234,
+            "count": 231
+        },
+        "ManateeLocomotionAudioVisual.Breathing.ReachedLowerSurface.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 231
+        },
+        "ManateeLocomotionAudioVisual.Breathing.ReachedLowerSurface.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 3.0,
+            "count": 231
+        },
+        "ManateeLocomotionAudioVisual.Breathing.CompletedCycle.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 231
+        },
+        "ManateeLocomotionAudioVisual.Breathing.CompletedCycle.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 3.0,
+            "count": 231
+        },
+        "ManateeLocomotionAudioVisual.Breathing.TargetAfterBreath.mean": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 231
+        },
+        "ManateeLocomotionAudioVisual.Breathing.TargetAfterBreath.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 3.0,
+            "count": 231
+        },
+        "ManateeLocomotionAudioVisual.Manatee.SuccessByBand.Middle.Moving.mean": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 249
+        },
+        "ManateeLocomotionAudioVisual.Manatee.SuccessByBand.Middle.Moving.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 2.0,
+            "count": 249
+        },
+        "ManateeLocomotionAudioVisual.Manatee.CaptureSeconds.Middle.Moving.mean": {
+            "value": 73.43968963623047,
+            "min": 5.779994964599609,
+            "max": 86.29753112792969,
+            "count": 180
+        },
+        "ManateeLocomotionAudioVisual.Manatee.CaptureSeconds.Middle.Moving.sum": {
+            "value": 73.43968963623047,
+            "min": 5.779994964599609,
+            "max": 144.8197250366211,
+            "count": 180
+        },
+        "ManateeLocomotionAudioVisual.Manatee.MeanSpeed.Middle.Moving.mean": {
+            "value": 0.530930757522583,
+            "min": 0.17151297628879547,
+            "max": 0.6765152812004089,
+            "count": 249
+        },
+        "ManateeLocomotionAudioVisual.Manatee.MeanSpeed.Middle.Moving.sum": {
+            "value": 0.530930757522583,
+            "min": 0.17151297628879547,
+            "max": 1.3049854636192322,
+            "count": 249
+        },
+        "ManateeLocomotionAudioVisual.IsTraining.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.IsTraining.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 400
+        },
+        "ManateeLocomotionAudioVisual.Manatee.SuccessByBand.Upper.Moving.mean": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 248
+        },
+        "ManateeLocomotionAudioVisual.Manatee.SuccessByBand.Upper.Moving.sum": {
+            "value": 2.0,
+            "min": 0.0,
+            "max": 2.0,
+            "count": 248
+        },
+        "ManateeLocomotionAudioVisual.Manatee.MeanSpeed.Upper.Moving.mean": {
+            "value": 0.5455925166606903,
+            "min": 0.2873409688472748,
+            "max": 0.6855673789978027,
+            "count": 248
+        },
+        "ManateeLocomotionAudioVisual.Manatee.MeanSpeed.Upper.Moving.sum": {
+            "value": 1.0911850333213806,
+            "min": 0.2873409688472748,
+            "max": 1.4781877398490906,
+            "count": 248
+        },
+        "ManateeLocomotionAudioVisual.Manatee.Success.Left.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 201
+        },
+        "ManateeLocomotionAudioVisual.Manatee.Success.Left.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 3.0,
+            "count": 201
+        },
+        "ManateeLocomotionAudioVisual.FixedInterest.Switched.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 149
+        },
+        "ManateeLocomotionAudioVisual.FixedInterest.Switched.sum": {
+            "value": 2.0,
+            "min": 1.0,
+            "max": 3.0,
+            "count": 149
+        },
+        "ManateeLocomotionAudioVisual.FixedInterest.Capture.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 149
+        },
+        "ManateeLocomotionAudioVisual.FixedInterest.Capture.sum": {
+            "value": 2.0,
+            "min": 1.0,
+            "max": 3.0,
+            "count": 149
+        },
+        "ManateeLocomotionAudioVisual.Manatee.SuccessByBand.Middle.Static.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 256
+        },
+        "ManateeLocomotionAudioVisual.Manatee.SuccessByBand.Middle.Static.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 4.0,
+            "count": 256
+        },
+        "ManateeLocomotionAudioVisual.Manatee.CaptureSeconds.Middle.Static.mean": {
+            "value": 21.66030502319336,
+            "min": 8.760009765625,
+            "max": 82.4781723022461,
+            "count": 210
+        },
+        "ManateeLocomotionAudioVisual.Manatee.CaptureSeconds.Middle.Static.sum": {
+            "value": 21.66030502319336,
+            "min": 8.760009765625,
+            "max": 159.95718383789062,
+            "count": 210
+        },
+        "ManateeLocomotionAudioVisual.Manatee.MeanSpeed.Middle.Static.mean": {
+            "value": 0.40277451276779175,
+            "min": 0.39803051948547363,
+            "max": 0.6908494234085083,
+            "count": 256
+        },
+        "ManateeLocomotionAudioVisual.Manatee.MeanSpeed.Middle.Static.sum": {
+            "value": 0.40277451276779175,
+            "min": 0.39803051948547363,
+            "max": 2.335777461528778,
+            "count": 256
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Grazing.Spawned.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 213
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Grazing.Spawned.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 3.0,
+            "count": 213
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Grazing.Capture.mean": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 214
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Grazing.Capture.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 3.0,
+            "count": 214
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Grazing.ArrivedByPolicy.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 112
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Grazing.ArrivedByPolicy.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 3.0,
+            "count": 112
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Grazing.Completed.mean": {
+            "value": 1.0,
+            "min": 0.5,
+            "max": 1.0,
+            "count": 112
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Grazing.Completed.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 3.0,
+            "count": 112
+        },
+        "ManateeLocomotionAudioVisual.Manatee.CaptureSeconds.Upper.Moving.mean": {
+            "value": 51.260982513427734,
+            "min": 8.760009765625,
+            "max": 77.43901824951172,
+            "count": 203
+        },
+        "ManateeLocomotionAudioVisual.Manatee.CaptureSeconds.Upper.Moving.sum": {
+            "value": 102.52196502685547,
+            "min": 8.760009765625,
+            "max": 139.6805877685547,
+            "count": 203
+        },
+        "ManateeLocomotionAudioVisual.Manatee.Success.Right.mean": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 143
+        },
+        "ManateeLocomotionAudioVisual.Manatee.Success.Right.sum": {
+            "value": 2.0,
+            "min": 0.0,
+            "max": 3.0,
+            "count": 143
+        },
+        "ManateeLocomotionAudioVisual.Manatee.CaptureSeconds.Lower.Moving.mean": {
+            "value": 53.4210319519043,
+            "min": 7.839993000030518,
+            "max": 85.3576889038086,
+            "count": 205
+        },
+        "ManateeLocomotionAudioVisual.Manatee.CaptureSeconds.Lower.Moving.sum": {
+            "value": 53.4210319519043,
+            "min": 7.839993000030518,
+            "max": 138.7807388305664,
+            "count": 205
+        },
+        "ManateeLocomotionAudioVisual.Manatee.Success.Front.mean": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 92
+        },
+        "ManateeLocomotionAudioVisual.Manatee.Success.Front.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 2.0,
+            "count": 92
+        },
+        "ManateeLocomotionAudioVisual.Losses.PolicyLoss.mean": {
+            "value": 0.024906046188940916,
+            "min": 0.02433345144769798,
+            "max": 0.045840891468590904,
+            "count": 120
+        },
+        "ManateeLocomotionAudioVisual.Losses.PolicyLoss.sum": {
+            "value": 0.024906046188940916,
+            "min": 0.02433345144769798,
+            "max": 0.045840891468590904,
+            "count": 120
+        },
+        "ManateeLocomotionAudioVisual.Losses.ValueLoss.mean": {
+            "value": 0.03129959424647192,
+            "min": 0.010468587560656792,
+            "max": 0.03129959424647192,
+            "count": 120
+        },
+        "ManateeLocomotionAudioVisual.Losses.ValueLoss.sum": {
+            "value": 0.03129959424647192,
+            "min": 0.010468587560656792,
+            "max": 0.03129959424647192,
+            "count": 120
+        },
+        "ManateeLocomotionAudioVisual.Policy.LearningRate.mean": {
+            "value": 1.7949976079999624e-07,
+            "min": 1.7949976079999624e-07,
+            "max": 7.437660083120001e-05,
+            "count": 120
+        },
+        "ManateeLocomotionAudioVisual.Policy.LearningRate.sum": {
+            "value": 1.7949976079999624e-07,
+            "min": 1.7949976079999624e-07,
+            "max": 7.437660083120001e-05,
+            "count": 120
+        },
+        "ManateeLocomotionAudioVisual.Policy.Epsilon.mean": {
+            "value": 0.10023919999999999,
+            "min": 0.10023919999999999,
+            "max": 0.1991688,
+            "count": 120
+        },
+        "ManateeLocomotionAudioVisual.Policy.Epsilon.sum": {
+            "value": 0.10023919999999999,
+            "min": 0.10023919999999999,
+            "max": 0.1991688,
+            "count": 120
+        },
+        "ManateeLocomotionAudioVisual.Policy.Beta.mean": {
+            "value": 2.193607999999975e-05,
+            "min": 2.193607999999975e-05,
+            "max": 0.00495852312,
+            "count": 120
+        },
+        "ManateeLocomotionAudioVisual.Policy.Beta.sum": {
+            "value": 2.193607999999975e-05,
+            "min": 2.193607999999975e-05,
+            "max": 0.00495852312,
+            "count": 120
+        },
+        "ManateeLocomotionAudioVisual.RuleActivities.Rest.Started.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 132
+        },
+        "ManateeLocomotionAudioVisual.RuleActivities.Rest.Started.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 2.0,
+            "count": 132
+        },
+        "ManateeLocomotionAudioVisual.RuleActivities.Rest.Completed.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 132
+        },
+        "ManateeLocomotionAudioVisual.RuleActivities.Rest.Completed.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 2.0,
+            "count": 132
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Lettuce.Spawned.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 245
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Lettuce.Spawned.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 4.0,
+            "count": 245
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Lettuce.ArrivedByPolicy.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 197
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Lettuce.ArrivedByPolicy.sum": {
+            "value": 2.0,
+            "min": 1.0,
+            "max": 4.0,
+            "count": 197
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Lettuce.Completed.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 197
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Lettuce.Completed.sum": {
+            "value": 2.0,
+            "min": 1.0,
+            "max": 4.0,
+            "count": 197
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Lettuce.Capture.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 247
+        },
+        "ManateeLocomotionAudioVisual.FoodTargets.Lettuce.Capture.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 4.0,
+            "count": 247
+        },
+        "ManateeLocomotionAudioVisual.Manatee.CaptureSeconds.Upper.Static.mean": {
+            "value": 51.42098617553711,
+            "min": 5.699995040893555,
+            "max": 82.71813201904297,
+            "count": 127
+        },
+        "ManateeLocomotionAudioVisual.Manatee.CaptureSeconds.Upper.Static.sum": {
+            "value": 51.42098617553711,
+            "min": 5.699995040893555,
+            "max": 133.6003761291504,
+            "count": 127
+        },
+        "ManateeLocomotionAudioVisual.Avoidance.CleanCapture.Low.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 73
+        },
+        "ManateeLocomotionAudioVisual.Avoidance.CleanCapture.Low.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 2.0,
+            "count": 73
+        },
+        "ManateeLocomotionAudioVisual.TrainingRest.Seconds.mean": {
+            "value": 2.99999737739563,
+            "min": 1.03999924659729,
+            "max": 3.759996771812439,
+            "count": 121
+        },
+        "ManateeLocomotionAudioVisual.TrainingRest.Seconds.sum": {
+            "value": 2.99999737739563,
+            "min": 1.03999924659729,
+            "max": 8.99999213218689,
+            "count": 121
+        }
+    },
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1795623709",
+        "python_version": "3.10.12 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 19:01:18) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "Assets/Manatee/MLAgents/Tools/train_manatee.py Assets/Manatee/MLAgents/Configs/ManateeLocomotionActivities.Obstacle.yaml",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.14.1+cpu",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1795633627"
+    },
+    "total": 9918.254270000005,
+    "count": 1,
+    "self": 0.04728250001790002,
+    "children": {
+        "run_training.setup": {
+            "total": 0.14812309999251738,
+            "count": 1,
+            "self": 0.14812309999251738
+        },
+        "TrainerController.start_learning": {
+            "total": 9918.058864399994,
+            "count": 1,
+            "self": 58.648840706126066,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 54.18115740001667,
+                    "count": 1,
+                    "self": 54.18115740001667
+                },
+                "TrainerController.advance": {
+                    "total": 9805.093127293861,
+                    "count": 1001934,
+                    "self": 142.47030439585797,
+                    "children": {
+                        "env_step": {
+                            "total": 9262.773946811503,
+                            "count": 1001934,
+                            "self": 8326.80804393682,
+                            "children": {
+                                "SubprocessEnvManager._take_step": {
+                                    "total": 921.7048164790613,
+                                    "count": 1001934,
+                                    "self": 58.14849317978951,
+                                    "children": {
+                                        "TorchPolicy.evaluate": {
+                                            "total": 863.5563232992718,
+                                            "count": 1000248,
+                                            "self": 863.5563232992718
+                                        }
+                                    }
+                                },
+                                "workers": {
+                                    "total": 14.261086395621533,
+                                    "count": 1001934,
+                                    "self": 0.0,
+                                    "children": {
+                                        "worker_root": {
+                                            "total": 9833.352795101644,
+                                            "count": 1001934,
+                                            "is_parallel": true,
+                                            "self": 2633.313320420566,
+                                            "children": {
+                                                "steps_from_proto": {
+                                                    "total": 0.004523999989032745,
+                                                    "count": 1,
+                                                    "is_parallel": true,
+                                                    "self": 0.00014029999147169292,
+                                                    "children": {
+                                                        "_process_rank_one_or_two_observation": {
+                                                            "total": 0.0043836999975610524,
+                                                            "count": 8,
+                                                            "is_parallel": true,
+                                                            "self": 0.0043836999975610524
+                                                        }
+                                                    }
+                                                },
+                                                "UnityEnvironment.step": {
+                                                    "total": 7200.034950681089,
+                                                    "count": 1001934,
+                                                    "is_parallel": true,
+                                                    "self": 407.81934817990987,
+                                                    "children": {
+                                                        "UnityEnvironment._generate_step_input": {
+                                                            "total": 72.7183570060588,
+                                                            "count": 1001934,
+                                                            "is_parallel": true,
+                                                            "self": 72.7183570060588
+                                                        },
+                                                        "communicator.exchange": {
+                                                            "total": 6386.572717401927,
+                                                            "count": 1001934,
+                                                            "is_parallel": true,
+                                                            "self": 6386.572717401927
+                                                        },
+                                                        "steps_from_proto": {
+                                                            "total": 332.92452809319366,
+                                                            "count": 1001934,
+                                                            "is_parallel": true,
+                                                            "self": 118.14723653320107,
+                                                            "children": {
+                                                                "_process_rank_one_or_two_observation": {
+                                                                    "total": 214.7772915599926,
+                                                                    "count": 8015472,
+                                                                    "is_parallel": true,
+                                                                    "self": 214.7772915599926
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        "trainer_advance": {
+                            "total": 399.84887608650024,
+                            "count": 1001934,
+                            "self": 24.355325687938603,
+                            "children": {
+                                "process_trajectory": {
+                                    "total": 119.3078868984303,
+                                    "count": 1001934,
+                                    "self": 112.93048789838213,
+                                    "children": {
+                                        "RLTrainer._checkpoint": {
+                                            "total": 6.377399000048172,
+                                            "count": 100,
+                                            "self": 6.377399000048172
+                                        }
+                                    }
+                                },
+                                "_update_policy": {
+                                    "total": 256.18566350013134,
+                                    "count": 120,
+                                    "self": 169.3828597998363,
+                                    "children": {
+                                        "TorchPPOOptimizer.update": {
+                                            "total": 86.80280370029504,
+                                            "count": 5760,
+                                            "self": 86.80280370029504
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "trainer_threads": {
+                    "total": 1.1999800335615873e-06,
+                    "count": 1,
+                    "self": 1.1999800335615873e-06
+                },
+                "TrainerController._save_models": {
+                    "total": 0.13573780001024716,
+                    "count": 1,
+                    "self": 0.09070010000141338,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.04503770000883378,
+                            "count": 1,
+                            "self": 0.04503770000883378
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
