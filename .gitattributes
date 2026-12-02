@@ -1,0 +1,32 @@
+# Unity text assets: merge as YAML, keep their line endings
+*.unity     text merge=unityyamlmerge eol=lf -diff
+*.prefab    text merge=unityyamlmerge eol=lf -diff
+*.asset     text merge=unityyamlmerge eol=lf -diff
+*.mat       text merge=unityyamlmerge eol=lf -diff
+*.meta      text eol=lf
+*.cs        text diff=csharp
+*.md        text
+*.yaml      text
+*.py        text
+*.ps1       text eol=crlf
+
+# Large binary files -> Git LFS
+*.apk       filter=lfs diff=lfs merge=lfs -text
+*.onnx      filter=lfs diff=lfs merge=lfs -text
+*.pt        filter=lfs diff=lfs merge=lfs -text
+*.fbx       filter=lfs diff=lfs merge=lfs -text
+*.FBX       filter=lfs diff=lfs merge=lfs -text
+*.png       filter=lfs diff=lfs merge=lfs -text
+*.jpg       filter=lfs diff=lfs merge=lfs -text
+*.jpeg      filter=lfs diff=lfs merge=lfs -text
+*.exr       filter=lfs diff=lfs merge=lfs -text
+*.hdr       filter=lfs diff=lfs merge=lfs -text
+*.tga       filter=lfs diff=lfs merge=lfs -text
+*.psd       filter=lfs diff=lfs merge=lfs -text
+*.wav       filter=lfs diff=lfs merge=lfs -text
+*.mp3       filter=lfs diff=lfs merge=lfs -text
+*.ogg       filter=lfs diff=lfs merge=lfs -text
+*.mp4       filter=lfs diff=lfs merge=lfs -text
+*.ttf       filter=lfs diff=lfs merge=lfs -text
+*.otf       filter=lfs diff=lfs merge=lfs -text
+events.out.tfevents.* filter=lfs diff=lfs merge=lfs -text
